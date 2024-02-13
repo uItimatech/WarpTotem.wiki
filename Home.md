@@ -2,8 +2,6 @@ The warp totem is a block allowing you to teleport to a **lodestone** linked to 
 
 The totem uses **ender pearls** from a **pot** placed above the totem in order to work. It will consume an **ender pearl** on warp.
 
-The totem uses **ender pearls** from a **pot** placed above the totem in order to work. It will consume an **ender pearl** on warp.
-
 
 ## Craft:
 ![Craft](https://cdn.modrinth.com/data/cached_images/c938831199b4f9bbce0ee55d23bf55a38a8a1529.png)
